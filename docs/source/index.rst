@@ -24,6 +24,7 @@ systematics are computed without time-ordered data.
 
    installation.rst
    quickstart.rst
+   nonlinear_response.rst
    formalism.rst
    conventions.rst
    systematics.rst
