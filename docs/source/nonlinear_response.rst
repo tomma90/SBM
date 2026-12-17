@@ -13,7 +13,7 @@ For an input signal :math:`d`, the response is
 
 .. math::
 
-   d_{\\rm out} = d + \\beta d^2.
+   d_{\rm out} = d + \beta d^2.
 
 Use :func:`sbm.quadratic_response` on the complete signal at the detector
 input. The model product convolves the spin components, so it generates the
