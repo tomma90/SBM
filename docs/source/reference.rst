@@ -9,6 +9,7 @@ Scan, signal and map-making
 
    sbm.HMaps
    sbm.SignalModel
+   sbm.quadratic_response
    sbm.SpinComponent
    sbm.Basis
    sbm.Sky

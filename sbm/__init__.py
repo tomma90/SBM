@@ -20,6 +20,7 @@ from .map_making import (
     noise_maps,
     orientation_matrix,
 )
+from .nonlinear import quadratic_response
 from .plotting import get_cmap
 from .signal_model import SignalModel, SpinComponent
 from .sky import Sky
@@ -58,6 +59,7 @@ __all__ = [
     "noise_covariance",
     "noise_maps",
     "orientation_matrix",
+    "quadratic_response",
     "spin",
     "systematics",
 ]
